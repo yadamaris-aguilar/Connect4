@@ -1,6 +1,26 @@
 # Connect4 Online
+
+A Java-based online multiplayer Connect Four game developed as a collaborative team project 
+
+## My Contributions
+
+My contributions focused on the core game logic and AI implementation:
+
+Core Game Logic (GameSession)
+
+Developed the initial implementation of core Connect Four mechanics, including turn handling, valid move detection, win and draw detection, and board-state management.
+
+Implemented board-copy functionality to support AI move simulations.
+
+Hard AI Bot (Collaborative Work)
+
+Collaborated with a teammate on the Hard AI bot.
+
+Contributed to implementing the Negamax search algorithm, alpha-beta pruning, and board-evaluation heuristic for strategic move selection.
+
+The project was subsequently revised and integrated by the team to bring the individual components together.
  
-## Prerequisites
+### Prerequisites
  
 This project is built using Apache Maven. Maven requires a **Java Development Kit (JDK)** — version 8 or later. Verify by running:
  
@@ -14,7 +34,7 @@ If you don't have a JDK installed, download one from [Adoptium](https://adoptium
  
 ## macOS
  
-### Option 1: Homebrew (Recommended)
+#### Option 1: Homebrew (Recommended)
  
 1. Install [Homebrew](https://brew.sh) if you haven't already.
 2. Run:
@@ -26,7 +46,7 @@ If you don't have a JDK installed, download one from [Adoptium](https://adoptium
    mvn -version
    ```
  
-### Option 2: Manual Install
+#### Option 2: Manual Install
  
 1. Download the latest binary `.tar.gz` from [maven.apache.org/download.cgi](https://maven.apache.org/download.cgi).
 2. Extract it to a directory of your choice:
